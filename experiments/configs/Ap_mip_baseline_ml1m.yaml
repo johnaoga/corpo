@@ -1,0 +1,19 @@
+# Run C: CP-SAT vs MIP (SCIP via pywraplp) on the same per-user model (Opt on, W-Rate on,
+# fixed-score C_u, full Rate domain), 1 thread, 30 s per user. The warm-start hint (rate-variable
+# models) is the same for both solvers; the extra block repeats rv=1 without it.
+# HiGHS is excluded: the pywraplp HiGHS backend core-dumped on real CF instances (job 8180899).
+name: Ap_mip_baseline_ml1m
+base: {max_users: 10000, dataset: ml-1m, user_sample: stratified, ub_candidate_set: false, optimality: true,
+       expl_rating_coupling: true, diagnose_infeasible: false}
+sweep:
+  method: [cp, mip]
+  mip_solver: [SCIP]
+  rate_vars: [false, true]
+  operator: [cf, mf, ease]
+extra:
+  - {method: cp, rate_vars: true, operator: cf, warm_start: false}
+  - {method: cp, rate_vars: true, operator: mf, warm_start: false}
+  - {method: mip, mip_solver: SCIP, rate_vars: true, operator: cf, warm_start: false}
+  - {method: mip, mip_solver: SCIP, rate_vars: true, operator: mf, warm_start: false}
+  - {method: cp, rate_vars: true, operator: ease, warm_start: false}
+  - {method: mip, mip_solver: SCIP, rate_vars: true, operator: ease, warm_start: false}

@@ -1,0 +1,94 @@
+# Registry of every experiment of the paper: which config produces which study folder, which paper items it feeds,
+# and how its slates are evaluated. Read by experiments/paper_runs.py (commands, index) and cluster/submit_paper.sh.
+#
+#   truth: full  -> oprec truth-eval --pessimistic --domains --elicit   (regret, domain projection, elicitation)
+#          pess  -> oprec truth-eval --pessimistic                       (regret only; used for the seed studies)
+#          none  -> no true ratings needed (NDCG, feasibility, timing)
+#   paper: items of the draft of 4 December 2026 that read this study ("supplementary" = released, not in the paper)
+#
+# Study folder = the `name` field of the config; several configs can write into one folder (e.g. B_budget_ml1m
+# writes into B_domain_ml1m). Order below = suggested run order (cheap first, then main ML-1M, then the rest).
+
+configs:
+  # ------------------------------------------------------------------ main results on MovieLens-1M (RQ1-RQ3)
+  B_domain_ml1m:        {study: B_domain_ml1m, truth: full, paper: [Figure 9, Table 8, Figure 11, Sec 9.2],
+                         what: "anchored rating domains [r~-delta, r~+delta] (imputer / user-mean anchor, delta 0..2, free) with and without (Opt); the zero-filled reference and possible"}
+  E_semantics_ml1m:     {study: E_semantics_ml1m, truth: full, paper: [Figure 9, Table 8, Figure 11, Sec 9.2],
+                         what: "necessary and robust (max-min) top-N over the same boxes; robust delta=0.5 is point imputation"}
+  D_plaus_ml1m:         {study: D_plaus_ml1m, truth: full, paper: [Figure 9, Table 8, Figure 10],
+                         what: "plausible: (Opt) with objective rel - lambda * sum |Rate - r~|, lambda 0.003..10"}
+  C_truth_baselines_main: {study: C_baselines, truth: full, paper: [Figure 9, Table 8],
+                         what: "B1 (unconstrained top-N) and B5 (impute every missing rating) on the users of B/D/E"}
+  A_ablation_ml1m:      {study: A_ablation_ml1m, truth: none, paper: [Table 8, Table 9, Table 11, Table 15],
+                         what: "2^4 CP ablation (rating vars x (Opt) x W-Rate x candidate rule) x 3 operators + B1/B3/B4/B5, all users; minimal repairs of infeasible users"}
+  R1_bias_ml1m:         {study: R1_bias_ml1m, truth: full, paper: [Figure 11, Sec 9.3],
+                         what: "anchors shifted by +1 / -1 star or with Gaussian noise sigma=1: point, possible delta 1/2, robust delta 1/2, plausible lambda 0.1/1"}
+  # ------------------------------------------------------------------ robustness: seeds (RQ6)
+  S_seeds_B_domain_ml1m: {study: S_seeds_B_domain_ml1m, truth: pess, paper: [Sec 9.6], what: "B_domain_ml1m with seeds 7 and 13"}
+  S_seeds_B_budget_ml1m: {study: S_seeds_B_domain_ml1m, truth: pess, paper: [supplementary], what: "B_budget_ml1m with seeds 7 and 13"}
+  S_seeds_D_plaus_ml1m: {study: S_seeds_D_plaus_ml1m, truth: pess, paper: [Sec 9.6], what: "D_plaus_ml1m with seeds 7 and 13"}
+  S_seeds_E_semantics_ml1m: {study: S_seeds_E_semantics_ml1m, truth: pess, paper: [Sec 9.6], what: "robust rows of E_semantics_ml1m with seeds 7 and 13"}
+  S_seeds_ref_ml1m:     {study: S_seeds_ref_ml1m, truth: pess, paper: [Sec 9.6], what: "the zero-filled reference for seeds 7 and 13"}
+  S_seeds_A:            {study: S_seeds_A, truth: none, paper: [Sec 9.6], what: "A_ablation core with seeds 7 and 13 (spread of infeasibility / NDCG)"}
+  S_seeds_A_baselines:  {study: S_seeds_A, truth: none, paper: [Sec 9.6], what: "baselines of S_seeds_A"}
+  # ------------------------------------------------------------------ other datasets with true ratings (RQ3, RQ6)
+  B_domain_kuairec:     {study: B_domain_kuairec, truth: full, paper: [Table 12], what: "as B_domain_ml1m on KuaiRec (fully observed small matrix)"}
+  E_semantics_kuairec:  {study: E_semantics_kuairec, truth: full, paper: [Table 12], what: "as E_semantics_ml1m on KuaiRec"}
+  D_plaus_kuairec:      {study: D_plaus_kuairec, truth: full, paper: [Table 12], what: "as D_plaus_ml1m on KuaiRec"}
+  C_truth_baselines_kuairec: {study: C_baselines, truth: full, paper: [Table 12], what: "B1 / B5 on KuaiRec"}
+  C_truth_extra:        {study: C_truth, truth: full, paper: [Table 12], what: "Yahoo! R3 and Coat (random-item test sets): reference and possible"}
+  C_truth_baselines:    {study: C_truth, truth: full, paper: [Table 12], what: "B1 / B5 on Yahoo! R3 and Coat"}
+  R1_bias_kuairec:      {study: R1_bias_kuairec, truth: full, paper: [Sec 9.3], what: "R1 anchor shift / noise on KuaiRec"}
+  R2_unconsumed_kuairec: {study: R2_unconsumed_kuairec, truth: full, paper: [Sec 9.3],
+                         what: "KuaiRec with 20 never-consumed items (known truth) per user in the rating scope: a natural +1 star anchor bias"}
+  R4_coat_ease_lambda:  {study: R4_coat_ease_lambda, truth: full, paper: [Sec 9.6], what: "Coat EASE with lambda 10..1000, with and without (Opt)"}
+  C_truth_coat_ease100: {study: C_truth_coat_ease100, truth: full, paper: [Sec 9.6], what: "Coat EASE rows of C_truth with lambda = 100"}
+  R1_sanity_kuairec:    {study: R1_sanity_kuairec, truth: full, paper: [check], what: "shift 0 with the R1 code reproduces B/D/E on KuaiRec (not in the released archive)"}
+  # ------------------------------------------------------------------ datasets without true ratings (RQ6, Appendix A.4)
+  A_ablation_ml10m:     {study: A_ablation_ml10m, truth: none, paper: [Table 16], what: "A_ablation on 10,000 stratified ML-10M users"}
+  A_newdata:            {study: A_newdata, truth: none, paper: [Table 16], what: "KuaiRec, Yahoo! R3, Coat, Book-Crossing, Amazon VG: operator x rating vars x (Opt)"}
+  A_newdata_baselines:  {study: A_newdata, truth: none, paper: [Table 16], what: "B1 / B5 for A_newdata"}
+  A_newdata_goodreads:  {study: A_newdata, truth: none, paper: [Table 16, Table 15], what: "Goodreads comics (10,000 stratified users)"}
+  A_newdata_baselines_goodreads: {study: A_newdata, truth: none, paper: [Table 16], what: "B1 / B5 on Goodreads"}
+  # ------------------------------------------------------------------ constraints and provider exposure (RQ4)
+  R5_exposure_noopt_ml1m: {study: R5_exposure_noopt_ml1m, truth: none, paper: [Table 15, Sec 9.4],
+                         what: "provider exposure without (Opt): joint batches of 50 vs sequential quotas, with / without rating vars"}
+  R5_exposure_noopt_goodreads: {study: R5_exposure_noopt_goodreads, truth: none, paper: [Table 15, Sec 9.4], what: "as above on Goodreads (1,594 author providers)"}
+  X4_exposure_ml1m:     {study: X4_exposure_ml1m, truth: none, paper: [Sec 9.4], what: "provider exposure with (Opt) (batch and sequential) + B4"}
+  X4_exposure_goodreads: {study: X4_exposure_goodreads, truth: none, paper: [Sec 9.4], what: "as above on Goodreads"}
+  # ------------------------------------------------------------------ solving (RQ5)
+  P_pairwise_ml1m:      {study: P_pairwise_ml1m, truth: none, paper: [Table 10, Table 4, Sec 7.4],
+                         what: "pairwise-margin rule, Sort counting rules and dominance cuts, with / without warm start, all ML-1M users"}
+  P_mzn_ml1m:           {study: P_pairwise_ml1m, truth: mzn, paper: [Table 10],
+                         what: "the same models exported to MiniZinc + Gecode: native Sort vs threshold decomposition, 200 users, no hints"}
+  Ap_mip_baseline_ml1m: {study: Ap_mip_baseline_ml1m, truth: none, paper: [Sec 9.5], what: "CP-SAT vs SCIP on the same models (fixed-score candidates)"}
+  Ap_ease_lambda_ml1m:  {study: Ap_ease_lambda_ml1m, truth: none, paper: [Sec 8.2], what: "choice of the EASE penalty on a separate split (seed 7)"}
+  # ------------------------------------------------------------------ released, not reported in the paper
+  A_contrast_ml1m:      {study: A_contrast_ml1m, truth: full, paper: [supplementary], what: "rating variables on consumed-but-unrated items vs on every unobserved item (the v2 scope)"}
+  B_budget_ml1m:        {study: B_domain_ml1m, truth: full, paper: [supplementary], what: "budgeted uncertainty: at most Gamma ratings leave their anchor"}
+  B_budget_kuairec:     {study: B_domain_kuairec, truth: full, paper: [supplementary], what: "as above on KuaiRec"}
+  B_domain_goodreads:   {study: B_domain_goodreads, truth: none, paper: [supplementary], what: "anchored domains on Goodreads (NDCG only)"}
+  B_budget_goodreads:   {study: B_domain_goodreads, truth: none, paper: [supplementary], what: "budget on Goodreads"}
+  D_plaus_goodreads:    {study: D_plaus_goodreads, truth: none, paper: [supplementary], what: "plausible on Goodreads"}
+  E_semantics_goodreads: {study: E_semantics_goodreads, truth: none, paper: [supplementary], what: "necessary / robust on Goodreads"}
+  C_truth_baselines_goodreads: {study: C_baselines, truth: none, paper: [supplementary], what: "B1 / B5 on Goodreads"}
+  P_pairwise_all_ml1m:  {study: P_pairwise_ml1m, truth: none, paper: [supplementary], what: "pairwise rule in the v2 scope (every unobserved item has a rating variable)"}
+  P_pairwise_goodreads: {study: P_pairwise_goodreads, truth: none, paper: [supplementary], what: "pairwise rule on Goodreads"}
+  Ap_cf_norm_sensitivity_ml1m: {study: Ap_cf_norm_sensitivity_ml1m, truth: none, paper: [supplementary], what: "item-kNN with global instead of per-column normalisation"}
+  Ap_diversity_modes_ml1m: {study: Ap_diversity_modes_ml1m, truth: none, paper: [supplementary], what: "(Div) by embedding, genre or both"}
+  Ap_rate_domain_ml1m:  {study: Ap_rate_domain_ml1m, truth: none, paper: [supplementary], what: "v2-era anchored domains (user range, imputer +-1)"}
+  Ap_scalability_ml1m:  {study: Ap_scalability_ml1m, truth: none, paper: [supplementary], what: "solve time vs M and N"}
+  Ap_wrate_threshold_ml1m: {study: Ap_wrate_threshold_ml1m, truth: none, paper: [supplementary], what: "W-Rate threshold eta_rate x kappa"}
+  X1_floor_ml1m:        {study: X1_floor, truth: none, paper: [supplementary], what: "quality floor instead of (Opt)"}
+  X1_floor_goodreads:   {study: X1_floor, truth: none, paper: [supplementary], what: "quality floor on Goodreads"}
+  X2_fair_ml1m:         {study: X2_fair, truth: none, paper: [supplementary], what: "FA*IR category / long-tail rules, p = 0.5"}
+  X2_fair_p03_ml1m:     {study: X2_fair, truth: none, paper: [supplementary], what: "FA*IR, p = 0.3"}
+  X2_fair_goodreads:    {study: X2_fair_goodreads, truth: none, paper: [supplementary], what: "FA*IR on Goodreads, p = 0.5"}
+  X2_fair_p03_goodreads: {study: X2_fair_goodreads, truth: none, paper: [supplementary], what: "FA*IR on Goodreads, p = 0.3"}
+
+# Steps that are not configs (no solving of slates)
+steps:
+  dataset_stats:  {paper: [Table 6], cmd: "oprec dataset-stats --out results/dataset_stats.csv"}
+  calibration:    {paper: [Table 14, Sec 8.3], cmd: "oprec calibration --datasets yahoo-r3 coat kuairec ml-1m amazon-vg --max-users 10000 --out results/B_calibration"}
+  calibration_r1: {paper: [supplementary], cmd: "oprec calibration --datasets kuairec ml-1m --max-users 10000 --shift -1 0 1 --out results/R1_calibration && oprec calibration --datasets kuairec ml-1m --max-users 10000 --noise 1 --out results/R1_calibration_noise"}
+  model_size:     {paper: [Table 4], cmd: "oprec model-size --config experiments/configs/P_pairwise_ml1m.yaml --condition-index 0 8 16 --out results/model_size_ml1m.csv"}

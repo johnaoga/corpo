@@ -1,0 +1,17 @@
+dataset,operator,class,n_users,pct_of_infeasible,pct_of_users
+ml-1m,cf,Opt x Cat: dropping the genre caps alone fixes it,2122,75.7,35.13
+ml-1m,cf,Opt x Div: dropping diversity alone fixes it,96,3.4,1.59
+ml-1m,cf,either Cat or Div alone fixes it,48,1.7,0.79
+ml-1m,cf,"needs two families relaxed (Cat+Div, Cat+Expl, Div+Expl)",221,7.9,3.66
+ml-1m,cf,Expl alone fixes it (possibly also Cat/Div),6,0.2,0.1
+ml-1m,cf,infeasible even without (Opt),310,11.1,5.13
+ml-1m,mf,Opt x Cat: dropping the genre caps alone fixes it,1166,50.7,19.3
+ml-1m,mf,Opt x Div: dropping diversity alone fixes it,388,16.9,6.42
+ml-1m,mf,either Cat or Div alone fixes it,62,2.7,1.03
+ml-1m,mf,"needs two families relaxed (Cat+Div, Cat+Expl, Div+Expl)",470,20.5,7.78
+ml-1m,mf,Expl alone fixes it (possibly also Cat/Div),62,2.7,1.03
+ml-1m,mf,infeasible even without (Opt),150,6.5,2.48
+ml-1m,ease,Opt x Cat: dropping the genre caps alone fixes it,1813,85.7,30.02
+ml-1m,ease,"needs two families relaxed (Cat+Div, Cat+Expl, Div+Expl)",24,1.1,0.4
+ml-1m,ease,Expl alone fixes it (possibly also Cat/Div),47,2.2,0.78
+ml-1m,ease,infeasible even without (Opt),231,10.9,3.82

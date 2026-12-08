@@ -1,0 +1,24 @@
+# Run A: rating variables restricted to consumed-but-unrated items (rate_scope=hidden), 2^4 CP ablation x 3 operators
+# (EASE now enters the combined model) + baselines, all ML-1M users.
+name: A_ablation_ml1m
+base: {max_users: 10000, dataset: ml-1m}
+sweep: {operator: [cf, mf, ease], rate_vars: [true, false], optimality: [true, false], expl_rating_coupling: [true, false], ub_candidate_set: [true, false]}
+extra:
+  - {method: b1_topn, operator: cf}
+  - {method: b1_topn, operator: mf}
+  - {method: b1_topn, operator: ease}
+  - {method: b3_mmr, operator: cf}
+  - {method: b3_mmr, operator: mf}
+  - {method: b3_mmr, operator: ease}
+  - {method: b4_fair, operator: cf}
+  - {method: b4_fair, operator: mf}
+  - {method: b4_fair, operator: ease}
+  - {method: b5_pipeline, operator: cf, optimality: false}
+  - {method: b5_pipeline, operator: mf, optimality: false}
+  - {method: b5_pipeline, operator: ease, optimality: false}
+  - {method: b5_pipeline, operator: cf, optimality: true}
+  - {method: b5_pipeline, operator: mf, optimality: true}
+  - {method: b5_pipeline, operator: ease, optimality: true}
+  - {operator: cf, cand_mix: 0.5}
+  - {operator: mf, cand_mix: 0.5}
+  - {operator: ease, cand_mix: 0.5}

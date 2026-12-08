@@ -1,0 +1,12 @@
+# Exact versions of every run in the paper (Python 3.12.3, Linux x86_64). `pip install -r requirements-lock.txt`
+# then `pip install -e .`. MiniZinc 2.11.0 (Gecode 6.6) is only needed for `oprec mzn-compare` (Table 10, top).
+numpy==2.5.4
+ortools==9.15.6755
+pandas==3.1.1
+protobuf==6.33.6
+PyYAML==6.0.3
+scipy==1.18.1
+tabulate==0.10.0
+pytest==9.2.0
+# report/ only
+matplotlib>=3.8

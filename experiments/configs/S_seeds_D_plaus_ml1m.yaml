@@ -1,0 +1,5 @@
+# Run D: objective sum fixed x - lambda sum |Rate - r~| (r~ = imputer); lambda = 0 is B's free condition and
+# lambda -> infinity approaches B's delta = 0.
+name: S_seeds_D_plaus_ml1m
+base: {max_users: 10000, dataset: ml-1m, user_sample: stratified, rate_anchor: imputer}
+sweep: {seed: [7, 13], operator: [cf, mf, ease], plaus_lambda: [0.003, 0.01, 0.03, 0.1, 0.3, 1.0, 10.0]}

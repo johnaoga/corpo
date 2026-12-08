@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "op-rec-cp"
+version = "1.0.0"
+description = "Constrained operator-based recommendation under partial observability: top-N slate selection with unknown ratings as constraint-programming variables (item-kNN, PureSVD, EASE; CP-SAT)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "John Aoga" }]
+keywords = ["recommender systems", "constraint programming", "top-N recommendation", "missing ratings",
+            "CP-SAT", "EASE", "item-kNN", "robust optimisation"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: POSIX :: Linux",
+  "Operating System :: MacOS",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "pandas>=2.1",
+  "ortools>=9.10",
+  "pyyaml>=6.0",
+  "tabulate>=0.9",
+]
+
+[project.optional-dependencies]
+report = ["matplotlib>=3.8"]
+test = ["pytest>=8"]
+dev = ["pytest>=8", "ruff>=0.4", "matplotlib>=3.8", "build", "twine"]
+
+[project.scripts]
+oprec = "op_rec_cp.cli:main"
+
+[project.urls]
+Documentation = "https://github.com/<owner>/op-rec-cp/tree/main/docs"
+Source = "https://github.com/<owner>/op-rec-cp"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+op_rec_cp = ["mzn/*.mzn"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

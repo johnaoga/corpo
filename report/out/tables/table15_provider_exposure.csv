@@ -1,0 +1,19 @@
+dataset,operator,mode,infeasible,feasible_alone_not_in_batch,relaxed_lower,relaxed_upper,out_slots_pct,providers_out,n_providers,d_ndcg
+ml-1m,cf,no (Exp),5.132450331125828,,,,3.37347294938918,7,18,
+ml-1m,cf,batch,5.13,0.0,,,0.29,3,18,-0.0002
+ml-1m,cf,sequential,5.13,,0.1,0.08,0.0,1,18,-0.0015
+ml-1m,mf,no (Exp),2.4834437086092715,,,,7.63327674023769,9,18,
+ml-1m,mf,batch,2.48,0.0,,,1.63,6,18,-0.0013
+ml-1m,mf,sequential,2.48,,0.33,0.1,1.41,5,18,-0.0037
+ml-1m,ease,no (Exp),3.8245033112582782,,,,10.659321742124291,8,18,
+ml-1m,ease,batch,4.6,0.78,,,1.7399999999999998,7,18,-0.0017
+ml-1m,ease,sequential,3.82,,0.1,1.09,1.59,4,18,-0.0095
+goodreads-comics,cf,no (Exp),14.46,,,,43.50011690437222,1120,1594,
+goodreads-comics,cf,batch,82.07,67.61,,,19.220000000000002,507,1594,-0.006
+goodreads-comics,cf,sequential,14.46,,19.54,40.76,22.35,713,1594,-0.025
+goodreads-comics,mf,no (Exp),33.22,,,,83.33433193529059,1551,1594,
+goodreads-comics,mf,batch,99.99,66.76,,,,0,1594,0.0
+goodreads-comics,mf,sequential,33.22,,8.08,57.79,76.59,1537,1594,-0.0123
+goodreads-comics,ease,no (Exp),23.12,,,,63.91389177939646,1464,1594,
+goodreads-comics,ease,batch,95.78,72.66,,,15.620000000000001,272,1594,-0.0032
+goodreads-comics,ease,sequential,23.12,,14.05,46.54,41.27,1325,1594,-0.0306

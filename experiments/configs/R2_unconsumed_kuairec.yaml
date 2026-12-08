@@ -1,0 +1,39 @@
+# R2 (RERUNS.md): KuaiRec with k = 20 never-consumed items (known truth) per user in the rating scope; the R1
+# methods at shift 0 plus the free-domain references (opt0 = matched-analysis reference, opt1).
+name: R2_unconsumed_kuairec
+base: {max_users: 10000, dataset: kuairec, user_sample: first, rate_anchor: imputer, rate_scope: hidden+unconsumed, rate_unconsumed_k: 20}
+extra:
+  - {operator: cf, rate_domain: anchor, rate_delta: 0.0, optimality: false}
+  - {operator: cf, rate_domain: anchor, rate_delta: 1.0, optimality: true}
+  - {operator: cf, rate_domain: anchor, rate_delta: 2.0, optimality: true}
+  - {operator: cf, rate_domain: anchor, rate_delta: 1.0, semantics: robust}
+  - {operator: cf, rate_domain: anchor, rate_delta: 2.0, semantics: robust}
+  - {operator: cf, plaus_lambda: 0.1}
+  - {operator: cf, plaus_lambda: 1.0}
+  - {operator: cf, optimality: false}
+  - {operator: cf, optimality: true}
+  - {operator: mf, rate_domain: anchor, rate_delta: 0.0, optimality: false}
+  - {operator: mf, rate_domain: anchor, rate_delta: 1.0, optimality: true}
+  - {operator: mf, rate_domain: anchor, rate_delta: 2.0, optimality: true}
+  - {operator: mf, rate_domain: anchor, rate_delta: 1.0, semantics: robust}
+  - {operator: mf, rate_domain: anchor, rate_delta: 2.0, semantics: robust}
+  - {operator: mf, plaus_lambda: 0.1}
+  - {operator: mf, plaus_lambda: 1.0}
+  - {operator: mf, optimality: false}
+  - {operator: mf, optimality: true}
+  - {operator: ease, rate_domain: anchor, rate_delta: 0.0, optimality: false}
+  - {operator: ease, rate_domain: anchor, rate_delta: 1.0, optimality: true}
+  - {operator: ease, rate_domain: anchor, rate_delta: 2.0, optimality: true}
+  - {operator: ease, rate_domain: anchor, rate_delta: 1.0, semantics: robust}
+  - {operator: ease, rate_domain: anchor, rate_delta: 2.0, semantics: robust}
+  - {operator: ease, plaus_lambda: 0.1}
+  - {operator: ease, plaus_lambda: 1.0}
+  - {operator: ease, optimality: false}
+  - {operator: ease, optimality: true}
+  # rows 28-33 (added 2 Dec): point imputation (robust over the one-integer box round(anchor)) and opt1 at delta 0.5
+  - {operator: cf, rate_domain: anchor, rate_delta: 0.5, semantics: robust}
+  - {operator: mf, rate_domain: anchor, rate_delta: 0.5, semantics: robust}
+  - {operator: ease, rate_domain: anchor, rate_delta: 0.5, semantics: robust}
+  - {operator: cf, rate_domain: anchor, rate_delta: 0.5, optimality: true}
+  - {operator: mf, rate_domain: anchor, rate_delta: 0.5, optimality: true}
+  - {operator: ease, rate_domain: anchor, rate_delta: 0.5, optimality: true}

@@ -1,0 +1,13 @@
+# Solve time vs candidate budget M, slate size N and |ActiveRate_u| (Section 10.2), on a
+# stratified 500-user sample. Full combined model (all constraints but Exp).
+name: Ap_scalability_ml1m
+base:
+  dataset: ml-1m
+  max_users: 500
+  user_sample: stratified
+  optimality: true
+sweep:
+  operator: [cf, mf, ease]
+  rate_vars: [true, false]
+  M: [20, 50, 100, 200]
+  N: [5, 10, 20]

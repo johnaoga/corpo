@@ -1,0 +1,21 @@
+# Smoke test of the paper pipeline on real data: MovieLens-1M (downloaded from GroupLens on first use, 6 MB),
+# 300 stratified users, the methods of Figure 9 for item-kNN and EASE. Run from the repository root:
+# examples/04_ml1m_smoke/run.sh   (about 10 min on 4 cores)
+# With `extra` and no `sweep`, the base itself is condition 0 (here: possible, full domain, item-kNN).
+name: ml1m_smoke
+base: {dataset: ml-1m, max_users: 300, user_sample: stratified, rate_anchor: imputer}
+extra:
+  - {operator: cf, rate_domain: anchor, rate_delta: -1.0, optimality: false}      # reference (zero-filled)
+  - {operator: cf, rate_domain: anchor, rate_delta: 0.5, semantics: robust}       # point
+  - {operator: cf, rate_domain: anchor, rate_delta: 1.0, semantics: robust}       # robust, delta = 1
+  - {operator: cf, rate_domain: anchor, rate_delta: -1.0, optimality: true}       # possible, free domain
+  - {operator: cf, plaus_lambda: 1.0}                                             # plausible, lambda = 1
+  - {operator: cf, method: b1_topn}                                               # B1
+  - {operator: cf, method: b5_pipeline, optimality: false}                        # B5 impute-then-select
+  - {operator: ease, rate_domain: anchor, rate_delta: -1.0, optimality: false}      # reference (zero-filled)
+  - {operator: ease, rate_domain: anchor, rate_delta: 0.5, semantics: robust}       # point
+  - {operator: ease, rate_domain: anchor, rate_delta: 1.0, semantics: robust}       # robust, delta = 1
+  - {operator: ease, rate_domain: anchor, rate_delta: -1.0, optimality: true}       # possible, free domain
+  - {operator: ease, plaus_lambda: 1.0}                                             # plausible, lambda = 1
+  - {operator: ease, method: b1_topn}                                               # B1
+  - {operator: ease, method: b5_pipeline, optimality: false}                        # B5 impute-then-select

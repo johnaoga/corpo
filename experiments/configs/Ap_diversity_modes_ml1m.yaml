@@ -1,0 +1,12 @@
+# Effect of the E_sim definition (F5): embedding cosine vs shared genre vs union.
+name: Ap_diversity_modes_ml1m
+base:
+  max_users: 10000
+  dataset: ml-1m
+  user_sample: stratified
+  ub_candidate_set: false     # isolate the E_sim effect from the UB candidate set
+sweep:
+  operator: [cf, mf, ease]
+  rate_vars: [true, false]
+  optimality: [true, false]
+  diversity_mode: [embedding, genre, both]

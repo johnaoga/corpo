@@ -1,0 +1,4 @@
+# Quality floor (Biega et al.): some completion gives sum_S Score >= floor * (sum of the N largest); floor = 1 is (Opt).
+name: X1_floor
+base: {dataset: ml-1m, max_users: 10000, user_sample: stratified}
+sweep: {operator: [cf, mf, ease], opt_floor: [0.8, 0.9, 0.95, 0.99]}

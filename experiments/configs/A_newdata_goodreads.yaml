@@ -1,0 +1,4 @@
+# Run A on the new datasets (reduced ablation): operator x rate_vars x optimality + B1 / B5.
+name: A_newdata
+base: {cat_upper_frac: 0.8, max_users: 10000, user_sample: stratified}
+sweep: {dataset: [goodreads-comics], operator: [cf, mf, ease], rate_vars: [true, false], optimality: [true, false]}

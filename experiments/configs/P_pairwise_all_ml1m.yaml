@@ -1,0 +1,5 @@
+# Run P with the v2 scope (every unobserved item carries a Rate variable): this is where the 2.5% hint-free MF
+# solve rate was measured. For MF the pairwise margin is posted over the k latent variables (Lat-space).
+name: P_pairwise_ml1m
+base: {max_users: 10000, dataset: ml-1m, user_sample: stratified, time_limit_s: 30, rate_scope: all}
+sweep: {operator: [cf, mf], warm_start: [false, true], opt_sort_rules: [false, true], opt_pairwise: [false, true]}

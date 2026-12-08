@@ -1,0 +1,9 @@
+dataset,users,items,ratings,unrated,density_pct,genres,providers,scale,truth
+ml-1m,6040,3706,1000209,0,4.47,18,18,1-5,True
+kuairec,1411,3327,198378,0,4.23,31,2031,1-5,True
+yahoo-r3,5400,1000,129179,0,2.39,0,0,1-5,True
+coat,290,300,6960,0,8.0,16,0,1-5,True
+ml-10m,69878,10677,10000054,0,1.34,19,19,1-5,False
+goodreads-comics,44956,10000,2834778,92184,0.65,9,1594,1-5,False
+bookcrossing,2462,9487,82246,160469,1.04,0,527,1-10,False
+amazon-vg,3052,2626,75637,0,0.94,29,214,1-5,False

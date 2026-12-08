@@ -1,0 +1,5 @@
+# R5 (RERUNS.md): provider exposure WITHOUT (Opt). The batch mode already drops individually infeasible users
+# and scales the quotas to the remaining slots; X4 fails because (Opt) pins each slate. Same grid as X4, opt off.
+name: R5_exposure_noopt_ml1m
+base: {max_users: 10000, dataset: ml-1m, provider_exposure: true, optimality: false}
+sweep: {operator: [cf, mf, ease], exp_mode: [batch, sequential], rate_vars: [true, false]}

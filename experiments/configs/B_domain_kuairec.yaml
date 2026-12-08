@@ -1,0 +1,12 @@
+# Run B: rating domains [r~ - delta, r~ + delta] around an anchor (imputer prediction or user mean), delta in
+# {0, 0.5, 1, 2, free}; plus the budgeted set (at most Gamma ratings leave the rounded imputer anchor).
+name: B_domain_kuairec
+base: {max_users: 10000, dataset: kuairec, user_sample: first, rate_domain: anchor}
+sweep: {operator: [cf, mf, ease], rate_anchor: [imputer, user_mean], rate_delta: [0.0, 0.5, 1.0, 2.0], optimality: [true, false]}
+extra:
+  - {operator: cf, rate_delta: -1.0, optimality: true}
+  - {operator: mf, rate_delta: -1.0, optimality: true}
+  - {operator: ease, rate_delta: -1.0, optimality: true}
+  - {operator: cf, rate_delta: -1.0, optimality: false}
+  - {operator: mf, rate_delta: -1.0, optimality: false}
+  - {operator: ease, rate_delta: -1.0, optimality: false}

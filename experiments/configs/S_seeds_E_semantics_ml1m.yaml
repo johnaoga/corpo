@@ -1,0 +1,4 @@
+# R3 (RERUNS.md): robust (max-min) selection with seeds 7 and 13 (seed 42 = E_semantics_ml1m).
+name: S_seeds_E_semantics_ml1m
+base: {max_users: 10000, dataset: ml-1m, user_sample: stratified, rate_domain: anchor, rate_anchor: imputer, semantics: robust}
+sweep: {seed: [7, 13], operator: [cf, mf, ease], rate_delta: [1.0, 2.0, -1.0]}

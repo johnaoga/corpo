@@ -1,0 +1,4 @@
+name: A_newdata
+base: {max_users: 10000, user_sample: stratified, optimality: false}
+sweep: {dataset: [kuairec, yahoo-r3, coat, bookcrossing, amazon-vg], operator: [cf, mf, ease], method: [b1_topn, b5_pipeline]}
+extra: []

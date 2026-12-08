@@ -1,0 +1,4 @@
+operator,infeasible dec,infeasible Sort,unfinished dec,unfinished Sort,median nodes dec,median nodes Sort
+item-kNN,49.0,49.0,2.0,2.0,294.5,246.0
+PureSVD,37.0,37.0,14.5,15.0,2115.0,2316.0
+EASE,34.0,35.5,17.0,16.0,4301.0,3236.0

@@ -1,0 +1,4 @@
+# Baselines on the same user samples as B / D / E (ML-1M 1k, Goodreads 1k, KuaiRec all) for the truth evaluation.
+name: C_baselines
+base: {cat_upper_frac: 0.8, max_users: 10000, user_sample: stratified, optimality: false}
+sweep: {dataset: [goodreads-comics], operator: [cf, mf, ease], method: [b1_topn, b5_pipeline]}

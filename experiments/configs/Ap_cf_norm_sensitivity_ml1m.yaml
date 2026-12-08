@@ -1,0 +1,14 @@
+# Sensitivity of the CF operator to its normalisation: "global" (raw cosine / one global constant,
+# i.e. the classical un-normalised item-kNN ranking) vs the spec's per-column normalisation.
+name: Ap_cf_norm_sensitivity_ml1m
+base: {max_users: 10000, dataset: ml-1m, operator: cf, cf_norm: global}
+sweep:
+  rate_vars: [true, false]
+  optimality: [true, false]
+  ub_candidate_set: [true, false]
+extra:
+  - {method: b1_topn}
+  - {method: b3_mmr}
+  - {method: b4_fair}
+  - {method: b5_pipeline, optimality: false}
+  - {method: b5_pipeline, optimality: true}

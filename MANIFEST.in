@@ -1,0 +1,9 @@
+# source distribution (PyPI): the package, its tests, docs and small examples. The experiments, report and cluster
+# folders (configs, analysis data, Slurm scripts) are distributed with the repository / release archive.
+include README.md LICENSE CITATION.cff CHANGELOG.md requirements-lock.txt
+recursive-include docs *.md
+recursive-include tests *.py
+recursive-include examples *.py *.sh *.yaml *.csv *.md
+prune examples/work
+prune examples/work_ml1m
+global-exclude __pycache__ *.pyc

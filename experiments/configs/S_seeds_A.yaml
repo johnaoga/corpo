@@ -1,0 +1,4 @@
+# Seeds 7 and 13 (split, SVD, CP-SAT) for the headline Run A core on ML-1M (all users).
+name: S_seeds_A
+base: {max_users: 10000, dataset: ml-1m}
+sweep: {seed: [7, 13], operator: [cf, mf, ease], rate_vars: [true, false], optimality: [true, false]}

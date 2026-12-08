@@ -1,0 +1,4 @@
+operator,|M_u| median,|M_u| p90,|A_u| median,|A_u| p90,variable candidates median,variable candidates p90,linking size median,linking size p90,largest support median,largest support p90,|M_u| mean,|M_u| max
+item-kNN,15.0,64.0,11.0,34.0,45.0,50.0,84.0,155.0,4.0,6.0,26.49453642384106,370
+PureSVD,15.0,64.0,15.0,64.0,50.0,50.0,750.0,3200.0,15.0,64.0,26.49453642384106,370
+EASE,15.0,64.0,15.0,64.0,50.0,50.0,750.0,3200.0,15.0,64.0,26.49453642384106,370

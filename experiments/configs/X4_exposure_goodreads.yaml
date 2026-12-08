@@ -1,0 +1,8 @@
+# Provider exposure: v2 batches of 50 vs arrival order with cumulative exposure (Biega et al.), + B4.
+name: X4_exposure_goodreads
+base: {cat_upper_frac: 0.8, max_users: 10000, dataset: goodreads-comics, user_sample: stratified, provider_exposure: true}
+sweep: {operator: [cf, mf, ease], exp_mode: [batch, sequential], rate_vars: [true, false]}
+extra:
+  - {method: b4_fair, operator: cf}
+  - {method: b4_fair, operator: mf}
+  - {method: b4_fair, operator: ease}

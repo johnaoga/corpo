@@ -1,0 +1,9 @@
+# Run A: Rate[u,j] domains anchored to evidence, so that W-Rate and Opt can actually bind
+# (with the full domain 1..K the solver just sets Rate = K and both are slack).
+name: Ap_rate_domain_ml1m
+base: {max_users: 10000, dataset: ml-1m, user_sample: stratified, rate_vars: true, ub_candidate_set: false}
+sweep:
+  operator: [cf, mf, ease]
+  rate_domain: [full, user_range, imputer_pm1]
+  optimality: [true, false]
+  expl_rating_coupling: [true, false]

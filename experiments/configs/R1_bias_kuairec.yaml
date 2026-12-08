@@ -1,0 +1,86 @@
+# R1 (RERUNS.md): biased / noisy anchor. 7 methods x 3 operators per anchor perturbation; shift 0 = B_domain/E/D.
+name: R1_bias_kuairec
+base: {max_users: 10000, dataset: kuairec, user_sample: first, rate_anchor: imputer}
+extra:
+  - {operator: cf, rate_domain: anchor, rate_delta: 0.0, optimality: false, rate_anchor_shift: 1.0}
+  - {operator: cf, rate_domain: anchor, rate_delta: 1.0, optimality: true, rate_anchor_shift: 1.0}
+  - {operator: cf, rate_domain: anchor, rate_delta: 2.0, optimality: true, rate_anchor_shift: 1.0}
+  - {operator: cf, rate_domain: anchor, rate_delta: 1.0, semantics: robust, rate_anchor_shift: 1.0}
+  - {operator: cf, rate_domain: anchor, rate_delta: 2.0, semantics: robust, rate_anchor_shift: 1.0}
+  - {operator: cf, plaus_lambda: 0.1, rate_anchor_shift: 1.0}
+  - {operator: cf, plaus_lambda: 1.0, rate_anchor_shift: 1.0}
+  - {operator: mf, rate_domain: anchor, rate_delta: 0.0, optimality: false, rate_anchor_shift: 1.0}
+  - {operator: mf, rate_domain: anchor, rate_delta: 1.0, optimality: true, rate_anchor_shift: 1.0}
+  - {operator: mf, rate_domain: anchor, rate_delta: 2.0, optimality: true, rate_anchor_shift: 1.0}
+  - {operator: mf, rate_domain: anchor, rate_delta: 1.0, semantics: robust, rate_anchor_shift: 1.0}
+  - {operator: mf, rate_domain: anchor, rate_delta: 2.0, semantics: robust, rate_anchor_shift: 1.0}
+  - {operator: mf, plaus_lambda: 0.1, rate_anchor_shift: 1.0}
+  - {operator: mf, plaus_lambda: 1.0, rate_anchor_shift: 1.0}
+  - {operator: ease, rate_domain: anchor, rate_delta: 0.0, optimality: false, rate_anchor_shift: 1.0}
+  - {operator: ease, rate_domain: anchor, rate_delta: 1.0, optimality: true, rate_anchor_shift: 1.0}
+  - {operator: ease, rate_domain: anchor, rate_delta: 2.0, optimality: true, rate_anchor_shift: 1.0}
+  - {operator: ease, rate_domain: anchor, rate_delta: 1.0, semantics: robust, rate_anchor_shift: 1.0}
+  - {operator: ease, rate_domain: anchor, rate_delta: 2.0, semantics: robust, rate_anchor_shift: 1.0}
+  - {operator: ease, plaus_lambda: 0.1, rate_anchor_shift: 1.0}
+  - {operator: ease, plaus_lambda: 1.0, rate_anchor_shift: 1.0}
+  - {operator: cf, rate_domain: anchor, rate_delta: 0.0, optimality: false, rate_anchor_shift: -1.0}
+  - {operator: cf, rate_domain: anchor, rate_delta: 1.0, optimality: true, rate_anchor_shift: -1.0}
+  - {operator: cf, rate_domain: anchor, rate_delta: 2.0, optimality: true, rate_anchor_shift: -1.0}
+  - {operator: cf, rate_domain: anchor, rate_delta: 1.0, semantics: robust, rate_anchor_shift: -1.0}
+  - {operator: cf, rate_domain: anchor, rate_delta: 2.0, semantics: robust, rate_anchor_shift: -1.0}
+  - {operator: cf, plaus_lambda: 0.1, rate_anchor_shift: -1.0}
+  - {operator: cf, plaus_lambda: 1.0, rate_anchor_shift: -1.0}
+  - {operator: mf, rate_domain: anchor, rate_delta: 0.0, optimality: false, rate_anchor_shift: -1.0}
+  - {operator: mf, rate_domain: anchor, rate_delta: 1.0, optimality: true, rate_anchor_shift: -1.0}
+  - {operator: mf, rate_domain: anchor, rate_delta: 2.0, optimality: true, rate_anchor_shift: -1.0}
+  - {operator: mf, rate_domain: anchor, rate_delta: 1.0, semantics: robust, rate_anchor_shift: -1.0}
+  - {operator: mf, rate_domain: anchor, rate_delta: 2.0, semantics: robust, rate_anchor_shift: -1.0}
+  - {operator: mf, plaus_lambda: 0.1, rate_anchor_shift: -1.0}
+  - {operator: mf, plaus_lambda: 1.0, rate_anchor_shift: -1.0}
+  - {operator: ease, rate_domain: anchor, rate_delta: 0.0, optimality: false, rate_anchor_shift: -1.0}
+  - {operator: ease, rate_domain: anchor, rate_delta: 1.0, optimality: true, rate_anchor_shift: -1.0}
+  - {operator: ease, rate_domain: anchor, rate_delta: 2.0, optimality: true, rate_anchor_shift: -1.0}
+  - {operator: ease, rate_domain: anchor, rate_delta: 1.0, semantics: robust, rate_anchor_shift: -1.0}
+  - {operator: ease, rate_domain: anchor, rate_delta: 2.0, semantics: robust, rate_anchor_shift: -1.0}
+  - {operator: ease, plaus_lambda: 0.1, rate_anchor_shift: -1.0}
+  - {operator: ease, plaus_lambda: 1.0, rate_anchor_shift: -1.0}
+  - {operator: cf, rate_domain: anchor, rate_delta: 0.0, optimality: false, rate_anchor_noise: 1.0}
+  - {operator: cf, rate_domain: anchor, rate_delta: 1.0, optimality: true, rate_anchor_noise: 1.0}
+  - {operator: cf, rate_domain: anchor, rate_delta: 2.0, optimality: true, rate_anchor_noise: 1.0}
+  - {operator: cf, rate_domain: anchor, rate_delta: 1.0, semantics: robust, rate_anchor_noise: 1.0}
+  - {operator: cf, rate_domain: anchor, rate_delta: 2.0, semantics: robust, rate_anchor_noise: 1.0}
+  - {operator: cf, plaus_lambda: 0.1, rate_anchor_noise: 1.0}
+  - {operator: cf, plaus_lambda: 1.0, rate_anchor_noise: 1.0}
+  - {operator: mf, rate_domain: anchor, rate_delta: 0.0, optimality: false, rate_anchor_noise: 1.0}
+  - {operator: mf, rate_domain: anchor, rate_delta: 1.0, optimality: true, rate_anchor_noise: 1.0}
+  - {operator: mf, rate_domain: anchor, rate_delta: 2.0, optimality: true, rate_anchor_noise: 1.0}
+  - {operator: mf, rate_domain: anchor, rate_delta: 1.0, semantics: robust, rate_anchor_noise: 1.0}
+  - {operator: mf, rate_domain: anchor, rate_delta: 2.0, semantics: robust, rate_anchor_noise: 1.0}
+  - {operator: mf, plaus_lambda: 0.1, rate_anchor_noise: 1.0}
+  - {operator: mf, plaus_lambda: 1.0, rate_anchor_noise: 1.0}
+  - {operator: ease, rate_domain: anchor, rate_delta: 0.0, optimality: false, rate_anchor_noise: 1.0}
+  - {operator: ease, rate_domain: anchor, rate_delta: 1.0, optimality: true, rate_anchor_noise: 1.0}
+  - {operator: ease, rate_domain: anchor, rate_delta: 2.0, optimality: true, rate_anchor_noise: 1.0}
+  - {operator: ease, rate_domain: anchor, rate_delta: 1.0, semantics: robust, rate_anchor_noise: 1.0}
+  - {operator: ease, rate_domain: anchor, rate_delta: 2.0, semantics: robust, rate_anchor_noise: 1.0}
+  - {operator: ease, plaus_lambda: 0.1, rate_anchor_noise: 1.0}
+  - {operator: ease, plaus_lambda: 1.0, rate_anchor_noise: 1.0}
+# R1 rows 8-9 (added): point imputation = robust / (Opt) over the rounded anchor (delta 0.5 = one value).
+  - {operator: cf, rate_domain: anchor, rate_delta: 0.5, semantics: robust, rate_anchor_shift: 1.0}
+  - {operator: cf, rate_domain: anchor, rate_delta: 0.5, optimality: true, rate_anchor_shift: 1.0}
+  - {operator: mf, rate_domain: anchor, rate_delta: 0.5, semantics: robust, rate_anchor_shift: 1.0}
+  - {operator: mf, rate_domain: anchor, rate_delta: 0.5, optimality: true, rate_anchor_shift: 1.0}
+  - {operator: ease, rate_domain: anchor, rate_delta: 0.5, semantics: robust, rate_anchor_shift: 1.0}
+  - {operator: ease, rate_domain: anchor, rate_delta: 0.5, optimality: true, rate_anchor_shift: 1.0}
+  - {operator: cf, rate_domain: anchor, rate_delta: 0.5, semantics: robust, rate_anchor_shift: -1.0}
+  - {operator: cf, rate_domain: anchor, rate_delta: 0.5, optimality: true, rate_anchor_shift: -1.0}
+  - {operator: mf, rate_domain: anchor, rate_delta: 0.5, semantics: robust, rate_anchor_shift: -1.0}
+  - {operator: mf, rate_domain: anchor, rate_delta: 0.5, optimality: true, rate_anchor_shift: -1.0}
+  - {operator: ease, rate_domain: anchor, rate_delta: 0.5, semantics: robust, rate_anchor_shift: -1.0}
+  - {operator: ease, rate_domain: anchor, rate_delta: 0.5, optimality: true, rate_anchor_shift: -1.0}
+  - {operator: cf, rate_domain: anchor, rate_delta: 0.5, semantics: robust, rate_anchor_noise: 1.0}
+  - {operator: cf, rate_domain: anchor, rate_delta: 0.5, optimality: true, rate_anchor_noise: 1.0}
+  - {operator: mf, rate_domain: anchor, rate_delta: 0.5, semantics: robust, rate_anchor_noise: 1.0}
+  - {operator: mf, rate_domain: anchor, rate_delta: 0.5, optimality: true, rate_anchor_noise: 1.0}
+  - {operator: ease, rate_domain: anchor, rate_delta: 0.5, semantics: robust, rate_anchor_noise: 1.0}
+  - {operator: ease, rate_domain: anchor, rate_delta: 0.5, optimality: true, rate_anchor_noise: 1.0}

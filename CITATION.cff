@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "op-rec-cp: constrained operator-based recommendation under partial observability"
+version: 1.0.0
+date-released: 2026-12-04
+license: MIT
+authors:
+  - family-names: Aoga
+    given-names: John
+    affiliation: UCLouvain
+preferred-citation:
+  type: article
+  title: "Constrained Operator-Based Recommendation under Partial Observability"
+  authors:
+    - family-names: Aoga
+      given-names: John
+  year: 2026
+  journal: "Journal of Artificial Intelligence Research (submitted)"

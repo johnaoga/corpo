@@ -1,0 +1,4 @@
+# Run E: necessary top-N and max-min robust selection over the same rating boxes.
+name: E_semantics_ml1m
+base: {max_users: 10000, dataset: ml-1m, user_sample: stratified, rate_domain: anchor, rate_anchor: imputer}
+sweep: {operator: [cf, mf, ease], semantics: [necessary, robust], rate_delta: [0.5, 1.0, 2.0, -1.0]}

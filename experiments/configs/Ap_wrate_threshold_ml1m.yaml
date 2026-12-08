@@ -1,0 +1,24 @@
+# Run B: W-Rate threshold sensitivity (full Rate domain). eta_rate only matters with coupling on;
+# the wr=false twins (one per operator x optimality x kappa) are the reference for every eta_rate.
+name: Ap_wrate_threshold_ml1m
+base: {max_users: 10000, dataset: ml-1m, user_sample: stratified, rate_vars: true, ub_candidate_set: false,
+       rate_domain: full}
+sweep:
+  operator: [cf, mf, ease]
+  optimality: [true, false]
+  expl_rating_coupling: [true]
+  eta_rate: [1.2, 2.0, 3.0]
+  kappa: [1, 2]
+extra:
+  - {operator: cf, optimality: true, expl_rating_coupling: false, kappa: 2}
+  - {operator: cf, optimality: false, expl_rating_coupling: false, kappa: 2}
+  - {operator: mf, optimality: true, expl_rating_coupling: false, kappa: 2}
+  - {operator: mf, optimality: false, expl_rating_coupling: false, kappa: 2}
+  - {operator: cf, optimality: true, expl_rating_coupling: false, kappa: 1}
+  - {operator: cf, optimality: false, expl_rating_coupling: false, kappa: 1}
+  - {operator: mf, optimality: true, expl_rating_coupling: false, kappa: 1}
+  - {operator: mf, optimality: false, expl_rating_coupling: false, kappa: 1}
+  - {operator: ease, optimality: true, expl_rating_coupling: false, kappa: 2}
+  - {operator: ease, optimality: false, expl_rating_coupling: false, kappa: 2}
+  - {operator: ease, optimality: true, expl_rating_coupling: false, kappa: 1}
+  - {operator: ease, optimality: false, expl_rating_coupling: false, kappa: 1}

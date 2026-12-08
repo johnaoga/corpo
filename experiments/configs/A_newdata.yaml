@@ -1,0 +1,4 @@
+# Run A on the new datasets (reduced ablation): operator x rate_vars x optimality + B1 / B5.
+name: A_newdata
+base: {max_users: 10000, user_sample: stratified}
+sweep: {dataset: [kuairec, yahoo-r3, coat, bookcrossing, amazon-vg], operator: [cf, mf, ease], rate_vars: [true, false], optimality: [true, false]}

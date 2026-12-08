@@ -1,0 +1,4 @@
+# R5 (RERUNS.md): provider exposure without (Opt) on Goodreads comics (see R5_exposure_noopt_ml1m).
+name: R5_exposure_noopt_goodreads
+base: {cat_upper_frac: 0.8, max_users: 10000, dataset: goodreads-comics, user_sample: stratified, provider_exposure: true, optimality: false}
+sweep: {operator: [cf, mf, ease], exp_mode: [batch, sequential], rate_vars: [true, false]}

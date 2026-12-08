@@ -1,0 +1,6 @@
+# Run P-native: conditions exported to MiniZinc + Gecode (scripts/mzn_compare.py), 200 users each.
+name: P_pairwise_ml1m
+base: {dataset: ml-1m, max_users: 1000, user_sample: stratified, time_limit_s: 30, warm_start: false}
+sweep: {operator: [cf, mf, ease]}
+extra:
+  - {operator: cf, rate_scope: all}

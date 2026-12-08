@@ -1,0 +1,10 @@
+# Run A contrast on the 1k stratified sample: v2 scope (all unobserved items carry Rate vars) vs v3 scope (hidden only).
+name: A_contrast_ml1m
+base: {max_users: 10000, dataset: ml-1m, user_sample: stratified, ub_candidate_set: true}
+sweep: {operator: [cf, mf], rate_scope: [all, hidden], optimality: [true, false], expl_rating_coupling: [true, false]}
+extra:
+  - {operator: ease, optimality: true}
+  - {operator: ease, optimality: false}
+  - {operator: cf, rate_vars: false, optimality: false}
+  - {operator: mf, rate_vars: false, optimality: false}
+  - {operator: ease, rate_vars: false, optimality: false}

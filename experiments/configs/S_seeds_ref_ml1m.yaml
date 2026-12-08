@@ -1,0 +1,5 @@
+# R3 follow-up (2 Dec): the matched-analysis reference (rating variables, no (Opt), free domain) for seeds 7 and 13.
+# S_seeds_B_domain_ml1m has this row only as an extra without a seed, i.e. at seed 42.
+name: S_seeds_ref_ml1m
+base: {max_users: 10000, dataset: ml-1m, user_sample: stratified, rate_domain: anchor, rate_delta: -1.0, optimality: false}
+sweep: {seed: [7, 13], operator: [cf, mf, ease]}

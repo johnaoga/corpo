@@ -1,0 +1,4 @@
+# R4 (RERUNS.md): Coat (300 items) EASE with a smaller L2 penalty; 1000 was tuned on ML-1M.
+name: R4_coat_ease_lambda
+base: {max_users: 10000, dataset: coat, user_sample: stratified, operator: ease}
+sweep: {optimality: [false, true], ease_lambda: [10.0, 100.0, 300.0, 1000.0]}

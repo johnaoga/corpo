@@ -1,0 +1,9 @@
+# Run P: does the pairwise-margin rule (and the Sort counting rules) strengthen propagation? Main measure: the
+# hint-free (warm_start=false) solve rate. 1k stratified ML-1M users, 30 s, 1 CP-SAT worker.
+name: P_pairwise_ml1m
+base: {max_users: 10000, dataset: ml-1m, user_sample: stratified, time_limit_s: 30}
+sweep: {operator: [cf, mf, ease], warm_start: [false, true], opt_sort_rules: [false, true], opt_pairwise: [false, true]}
+extra:
+  - {operator: cf, warm_start: false, opt_dominance_cuts: true}
+  - {operator: mf, warm_start: false, opt_dominance_cuts: true}
+  - {operator: ease, warm_start: false, opt_dominance_cuts: true}

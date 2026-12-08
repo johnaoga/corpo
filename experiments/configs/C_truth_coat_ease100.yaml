@@ -1,0 +1,8 @@
+# R4 follow-up (2 Dec): the Coat EASE rows of C_truth (and the B1/B5 baselines) with ease_lambda 100. R4 showed
+# lambda 1000 (tuned on ML-1M) makes Coat EASE + (Opt) 86.6% infeasible; at 100 it is 0.3%, like MF (0.3%).
+name: C_truth_coat_ease100
+base: {max_users: 10000, user_sample: stratified, dataset: coat, operator: ease, ease_lambda: 100.0}
+sweep: {rate_domain: [anchor], rate_anchor: [imputer], rate_delta: [-1.0, 0.0, 1.0], optimality: [true, false]}
+extra:
+  - {method: b1_topn, optimality: false}
+  - {method: b5_pipeline, optimality: false}

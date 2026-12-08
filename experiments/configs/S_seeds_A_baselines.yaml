@@ -1,0 +1,3 @@
+name: S_seeds_A
+base: {max_users: 10000, dataset: ml-1m, optimality: false}
+sweep: {seed: [7, 13], operator: [cf, mf, ease], method: [b1_topn, b5_pipeline]}

@@ -1,0 +1,4 @@
+name: A_newdata
+base: {cat_upper_frac: 0.8, max_users: 10000, user_sample: stratified, optimality: false}
+sweep: {dataset: [goodreads-comics], operator: [cf, mf, ease], method: [b1_topn, b5_pipeline]}
+extra: []

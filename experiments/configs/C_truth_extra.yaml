@@ -1,0 +1,4 @@
+# Run C support on Yahoo! R3 and Coat (self-selected train, MAR random test, known hidden ratings).
+name: C_truth
+base: {max_users: 10000, user_sample: stratified, rate_domain: anchor, rate_anchor: imputer}
+sweep: {dataset: [yahoo-r3, coat], operator: [cf, mf, ease], rate_delta: [-1.0, 0.0, 1.0], optimality: [true, false]}

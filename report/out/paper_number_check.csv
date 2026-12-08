@@ -1,0 +1,528 @@
+check,regenerated,paper,ok
+T4 item-kNN |M_u| median,15.0,15.0,True
+T4 item-kNN |M_u| p90,64.0,64.0,True
+T4 item-kNN |A_u| median,11.0,11.0,True
+T4 item-kNN |A_u| p90,34.0,34.0,True
+T4 item-kNN variable candidates median,45.0,45.0,True
+T4 item-kNN variable candidates p90,50.0,50.0,True
+T4 item-kNN linking size median,84.0,84.0,True
+T4 item-kNN linking size p90,155.0,155.0,True
+T4 item-kNN largest support median,4.0,4.0,True
+T4 item-kNN largest support p90,6.0,6.0,True
+T4 PureSVD |M_u| median,15.0,15.0,True
+T4 PureSVD |M_u| p90,64.0,64.0,True
+T4 PureSVD |A_u| median,15.0,15.0,True
+T4 PureSVD |A_u| p90,64.0,64.0,True
+T4 PureSVD variable candidates median,50.0,50.0,True
+T4 PureSVD variable candidates p90,50.0,50.0,True
+T4 PureSVD linking size median,750.0,750.0,True
+T4 PureSVD linking size p90,3200.0,3200.0,True
+T4 PureSVD largest support median,15.0,15.0,True
+T4 PureSVD largest support p90,64.0,64.0,True
+T4 EASE |M_u| median,15.0,15.0,True
+T4 EASE |M_u| p90,64.0,64.0,True
+T4 EASE |A_u| median,15.0,15.0,True
+T4 EASE |A_u| p90,64.0,64.0,True
+T4 EASE variable candidates median,50.0,50.0,True
+T4 EASE variable candidates p90,50.0,50.0,True
+T4 EASE linking size median,750.0,750.0,True
+T4 EASE linking size p90,3200.0,3200.0,True
+T4 EASE largest support median,15.0,15.0,True
+T4 EASE largest support p90,64.0,64.0,True
+T4 / 5.5 mean |M_u|,26.49453642384106,26.5,True
+T4 / 5.5 max |M_u|,370.0,370.0,True
+T6 ml-1m users,6040.0,6040.0,True
+T6 ml-1m items,3706.0,3706.0,True
+T6 ml-1m ratings,1000209.0,1000209.0,True
+T6 ml-1m unrated,0.0,0.0,True
+T6 ml-1m density_pct,4.47,4.47,True
+T6 kuairec users,1411.0,1411.0,True
+T6 kuairec items,3327.0,3327.0,True
+T6 kuairec ratings,198378.0,198378.0,True
+T6 kuairec unrated,0.0,0.0,True
+T6 kuairec density_pct,4.23,4.23,True
+T6 yahoo-r3 users,5400.0,5400.0,True
+T6 yahoo-r3 items,1000.0,1000.0,True
+T6 yahoo-r3 ratings,129179.0,129179.0,True
+T6 yahoo-r3 unrated,0.0,0.0,True
+T6 yahoo-r3 density_pct,2.39,2.39,True
+T6 coat users,290.0,290.0,True
+T6 coat items,300.0,300.0,True
+T6 coat ratings,6960.0,6960.0,True
+T6 coat unrated,0.0,0.0,True
+T6 coat density_pct,8.0,8.0,True
+T6 ml-10m users,69878.0,69878.0,True
+T6 ml-10m items,10677.0,10677.0,True
+T6 ml-10m ratings,10000054.0,10000054.0,True
+T6 ml-10m unrated,0.0,0.0,True
+T6 ml-10m density_pct,1.34,1.34,True
+T6 goodreads-comics users,44956.0,44956.0,True
+T6 goodreads-comics items,10000.0,10000.0,True
+T6 goodreads-comics ratings,2834778.0,2834778.0,True
+T6 goodreads-comics unrated,92184.0,92184.0,True
+T6 goodreads-comics density_pct,0.65,0.65,True
+T6 bookcrossing users,2462.0,2462.0,True
+T6 bookcrossing items,9487.0,9487.0,True
+T6 bookcrossing ratings,82246.0,82246.0,True
+T6 bookcrossing unrated,160469.0,160469.0,True
+T6 bookcrossing density_pct,1.04,1.04,True
+T6 amazon-vg users,3052.0,3052.0,True
+T6 amazon-vg items,2626.0,2626.0,True
+T6 amazon-vg ratings,75637.0,75637.0,True
+T6 amazon-vg unrated,0.0,0.0,True
+T6 amazon-vg density_pct,0.94,0.94,True
+F9 cf possible change %,-21.57198126008022,-22.0,True
+F9 cf robust change %,-35.9840900550782,-36.0,True
+F9 cf plausible change %,-54.674279265934935,-55.0,True
+F9 cf robust delta=1 change %,-83.49379920256766,-83.0,True
+F9 cf point change %,-85.84842703192328,-86.0,True
+F9 mf possible change %,-16.0151426789121,-16.0,True
+F9 mf robust change %,-48.70435449342545,-49.0,True
+F9 mf plausible change %,-57.13549913023333,-57.0,True
+F9 mf robust delta=1 change %,-89.6009124634908,-90.0,True
+F9 mf point change %,-92.14259588279701,-92.0,True
+F9 ease possible change %,-12.086425517731348,-12.0,True
+F9 ease robust change %,-41.68695810943418,-42.0,True
+F9 ease plausible change %,-56.21040348138428,-56.0,True
+F9 ease robust delta=1 change %,-86.98163967343085,-87.0,True
+F9 ease point change %,-89.27181447986092,-89.0,True
+9.1 cf reference regret %,3.7592003602969744,3.8,True
+9.1 cf point regret %,0.5319859820036292,0.53,True
+9.1 cf B5 / reference,5.57991840947788,5.6,True
+9.1 mf reference regret %,3.599206336454893,3.6,True
+9.1 mf point regret %,0.28280418686723763,0.28,True
+9.1 mf B5 / reference,21.748794957297424,22.0,True
+9.1 ease reference regret %,1.9365302986514332,1.9,True
+9.1 ease point regret %,0.2077545630930291,0.21,True
+9.1 ease B5 / reference,37.53358533901975,38.0,True
+9.2 cf possible coverage %,56.49214659685864,56.0,True
+9.2 mf possible coverage %,62.05432937181664,62.0,True
+9.2 ease possible coverage %,65.94938887932518,66.0,True
+T8 reference cf NDCG,0.27176786450496726,0.2718,True
+T8 reference mf NDCG,0.328624213167331,0.3286,True
+T8 reference ease NDCG,0.39947277762547356,0.3995,True
+T8 possible cf NDCG,0.2752109536218138,0.2752,True
+T8 possible cf delta,0.0034430891168465427,0.0034,True
+T8 possible mf NDCG,0.33054423994633164,0.3305,True
+T8 possible mf delta,0.0019200267790006609,0.0019,True
+T8 possible ease NDCG,0.4005693285746297,0.4006,True
+T8 possible ease delta,0.0010965509491561165,0.0011,True
+T8 robust cf NDCG,0.2782589803953799,0.2783,True
+T8 robust cf delta,0.006491115890412624,0.0065,True
+T8 robust mf NDCG,0.3325713729421844,0.3326,True
+T8 robust mf delta,0.003947159774853437,0.0039,True
+T8 robust ease NDCG,0.4035502679346601,0.4036,True
+T8 robust ease delta,0.004077490309186527,0.0041,True
+T8 plausible cf NDCG,0.2796228315573771,0.2796,True
+T8 plausible cf delta,0.007854967052409845,0.0079,True
+T8 plausible mf NDCG,0.33532194056237796,0.3353,True
+T8 plausible mf delta,0.006697727395046982,0.0067,True
+T8 plausible ease NDCG,0.4040036630455756,0.404,True
+T8 plausible ease delta,0.004530885420102049,0.0045,True
+T8 robust delta=1 cf NDCG,0.2841522041342624,0.2842,True
+T8 robust delta=1 cf delta,0.012384339629295138,0.0124,True
+T8 robust delta=1 mf NDCG,0.3403679506088794,0.3404,True
+T8 robust delta=1 mf delta,0.01174373744154844,0.0117,True
+T8 robust delta=1 ease NDCG,0.406928397308354,0.4069,True
+T8 robust delta=1 ease delta,0.007455619682880443,0.0075,True
+T8 point cf NDCG,0.28456817612188806,0.2846,True
+T8 point cf delta,0.012800311616920801,0.0128,True
+T8 point mf NDCG,0.3402842546611168,0.3403,True
+T8 point mf delta,0.0116600414937858,0.0117,True
+T8 point ease NDCG,0.4069272260834277,0.4069,True
+T8 point ease delta,0.0074544484579541215,0.0075,True
+T8 B1 (no constraints) cf NDCG,0.2786936628804118,0.2787,True
+T8 B1 (no constraints) cf delta,0.006925798375444547,0.0069,True
+T8 B1 (no constraints) mf NDCG,0.3381116557570041,0.3381,True
+T8 B1 (no constraints) mf delta,0.0094874425896731,0.0095,True
+T8 B1 (no constraints) ease NDCG,0.4100686521810065,0.4101,True
+T8 B1 (no constraints) ease delta,0.010595874555532958,0.0106,True
+T8 MMR cf NDCG,0.2578318159783254,0.2578,True
+T8 MMR cf delta,-0.013936048526641875,-0.0139,True
+T8 MMR mf NDCG,0.31218229370512246,0.3122,True
+T8 MMR mf delta,-0.01644191946220852,-0.0164,True
+T8 MMR ease NDCG,0.4076314159914843,0.4076,True
+T8 MMR ease delta,0.008158638366010718,0.0082,True
+T8 B5 cf NDCG,0.19146640019933922,0.1915,True
+T8 B5 cf delta,-0.08030146430562804,-0.0803,True
+T8 B5 mf NDCG,0.061345986336790365,0.0613,True
+T8 B5 mf delta,-0.2672782268305406,-0.2673,True
+T8 B5 ease NDCG,0.05930467435699175,0.0593,True
+T8 B5 ease delta,-0.3401681032684818,-0.3402,True
+T9 B1 (top-N) cat cf,77.54966887417218,77.6,False
+T9 B1 (top-N) cat mf,63.64238410596027,63.6,True
+T9 B1 (top-N) cat ease,69.50331125827815,69.5,True
+T9 B1 (top-N) div cf,10.778145695364238,10.8,True
+T9 B1 (top-N) div mf,30.811258278145694,30.8,True
+T9 B1 (top-N) div ease,0.0,0.0,True
+T9 B1 (top-N) expl cf,0.26490066225165565,0.3,True
+T9 B1 (top-N) expl mf,3.3443708609271523,3.3,True
+T9 B1 (top-N) expl ease,2.814569536423841,2.8,True
+T9 MMR cat cf,70.29801324503312,70.3,True
+T9 MMR cat mf,46.8046357615894,46.8,True
+T9 MMR cat ease,68.27814569536424,68.3,True
+T9 MMR div cf,1.8377483443708609,1.8,True
+T9 MMR div mf,3.6589403973509933,3.7,True
+T9 MMR div ease,0.0,0.0,True
+T9 MMR expl cf,0.8112582781456954,0.8,True
+T9 MMR expl mf,9.304635761589404,9.3,True
+T9 MMR expl ease,3.443708609271523,3.4,True
+T9 CPFair (greedy) cat cf,75.74503311258277,75.7,True
+T9 CPFair (greedy) cat mf,62.66556291390729,62.7,True
+T9 CPFair (greedy) cat ease,69.23841059602648,69.2,True
+T9 CPFair (greedy) div cf,10.596026490066226,10.6,True
+T9 CPFair (greedy) div mf,30.149006622516556,30.1,True
+T9 CPFair (greedy) div ease,0.0,0.0,True
+T9 CPFair (greedy) expl cf,0.46357615894039733,0.5,True
+T9 CPFair (greedy) expl mf,2.9304635761589406,2.9,True
+T9 CPFair (greedy) expl ease,2.5165562913907285,2.5,True
+T9 constraint model cat cf,0.0,0.0,True
+T9 constraint model cat mf,0.0,0.0,True
+T9 constraint model cat ease,0.0,0.0,True
+T9 constraint model div cf,0.0,0.0,True
+T9 constraint model div mf,0.0,0.0,True
+T9 constraint model div ease,0.0,0.0,True
+T9 constraint model expl cf,0.0,0.0,True
+T9 constraint model expl mf,0.0,0.0,True
+T9 constraint model expl ease,0.0,0.0,True
+T10 item-kNN Gecode infeasible dec,49.0,49.0,True
+T10 item-kNN Gecode infeasible Sort,49.0,49.0,True
+T10 item-kNN unfinished dec,2.0,2.0,True
+T10 item-kNN unfinished Sort,2.0,2.0,True
+T10 item-kNN median nodes dec,294.5,295.0,True
+T10 item-kNN median nodes Sort,246.0,246.0,True
+T10 PureSVD Gecode infeasible dec,37.0,37.0,True
+T10 PureSVD Gecode infeasible Sort,37.0,37.0,True
+T10 PureSVD unfinished dec,14.5,14.5,True
+T10 PureSVD unfinished Sort,15.0,15.0,True
+T10 PureSVD median nodes dec,2115.0,2115.0,True
+T10 PureSVD median nodes Sort,2316.0,2316.0,True
+T10 EASE Gecode infeasible dec,34.0,34.0,True
+T10 EASE Gecode infeasible Sort,35.5,35.5,True
+T10 EASE unfinished dec,17.0,17.0,True
+T10 EASE unfinished Sort,16.0,16.0,True
+T10 EASE median nodes dec,4301.0,4301.0,True
+T10 EASE median nodes Sort,3236.0,3236.0,True
+T10 timeouts ws=False no rule mf,5.1158940397351,5.1,True
+T10 timeouts ws=False no rule ease,5.314569536423841,5.3,True
+T10 timeouts ws=False Sort counting rules mf,4.751655629139073,4.8,True
+T10 timeouts ws=False Sort counting rules ease,4.900662251655629,4.9,True
+T10 timeouts ws=False pairwise rule mf,3.410596026490066,3.4,True
+T10 timeouts ws=False pairwise rule ease,3.3112582781456954,3.3,True
+T10 timeouts ws=True no rule mf,1.390728476821192,1.4,True
+T10 timeouts ws=True no rule ease,1.5562913907284768,1.6,True
+T10 timeouts ws=True Sort counting rules mf,1.4569536423841059,1.5,True
+T10 timeouts ws=True Sort counting rules ease,1.5231788079470199,1.5,True
+T10 timeouts ws=True pairwise rule mf,0.3973509933774834,0.4,True
+T10 timeouts ws=True pairwise rule ease,0.347682119205298,0.35,True
+T10 p95 s PureSVD warm no rule,5.246043909900017,5.2,True
+T10 p95 s PureSVD warm Sort counting rules,5.059238574400018,5.1,True
+T10 p95 s PureSVD warm pairwise rule,1.5037973859000011,1.5,True
+9.5 CP-SAT median ms PureSVD,19.557925,20.0,True
+9.5 CP-SAT median ms EASE,30.796534,31.0,True
+9.5 SCIP median ms PureSVD,121.5,122.0,True
+9.5 SCIP median ms EASE,127.0,127.0,True
+9.5 SCIP timeouts PureSVD,0.016556291390728478,0.02,True
+9.5 SCIP timeouts EASE,0.04966887417218543,0.05,True
+9.5 CP-SAT timeouts PureSVD,1.3410596026490067,1.3,True
+9.5 CP-SAT timeouts EASE,1.5562913907284768,1.6,True
+9.5 SCIP p95 s PureSVD,2.390350000000001,2.4,True
+9.5 CP-SAT p95 s PureSVD,4.543350128300038,4.5,True
+9.5 CP-SAT p95 s EASE,1.8749524165500033,1.9,True
+"9.5 item-kNN infeasible, fixed-score candidates",49.68543046357616,49.7,True
+T11 cf Opt x Cat: dropping the genre caps alone,75.7,75.7,True
+T11 mf Opt x Cat: dropping the genre caps alone,50.7,50.7,True
+T11 ease Opt x Cat: dropping the genre caps alone,85.7,85.7,True
+T11 cf Opt x Div: dropping diversity alone fixe,3.4,3.4,True
+T11 mf Opt x Div: dropping diversity alone fixe,16.9,16.9,True
+T11 ease Opt x Div: dropping diversity alone fixe,0.0,0.0,True
+T11 cf either Cat or Div alone fixes it,1.7,1.7,True
+T11 mf either Cat or Div alone fixes it,2.7,2.7,True
+T11 ease either Cat or Div alone fixes it,0.0,0.0,True
+"T11 cf needs two families relaxed (Cat+Div, Cat",7.9,7.9,True
+"T11 mf needs two families relaxed (Cat+Div, Cat",20.5,20.5,True
+"T11 ease needs two families relaxed (Cat+Div, Cat",1.1,1.1,True
+T11 cf Expl alone fixes it (possibly also Cat/D,0.2,0.2,True
+T11 mf Expl alone fixes it (possibly also Cat/D,2.7,2.7,True
+T11 ease Expl alone fixes it (possibly also Cat/D,2.2,2.2,True
+T11 cf infeasible even without (Opt),11.1,11.1,True
+T11 mf infeasible even without (Opt),6.5,6.5,True
+T11 ease infeasible even without (Opt),10.9,10.9,True
+T12 kuairec item-kNN reference,6.911819520261106,6.91,True
+T12 kuairec item-kNN point,1.1111132179382122,1.11,True
+T12 kuairec item-kNN plausible,1.0926662444314856,1.09,True
+T12 kuairec item-kNN robust,5.071392835910662,5.07,True
+T12 kuairec item-kNN possible,5.109009980058475,5.11,True
+T12 kuairec item-kNN B5,25.5270669730404,25.5,True
+T12 kuairec PureSVD reference,3.3133353886800325,3.31,True
+T12 kuairec PureSVD point,0.16369377003565094,0.16,True
+T12 kuairec PureSVD plausible,0.2291008203690977,0.23,True
+T12 kuairec PureSVD robust,1.5348934404782515,1.53,True
+T12 kuairec PureSVD possible,3.0437066268537416,3.04,True
+T12 kuairec PureSVD B5,67.8356048600444,67.8,True
+T12 kuairec EASE reference,4.181370975786703,4.18,True
+T12 kuairec EASE point,0.21090599799674098,0.21,True
+T12 kuairec EASE plausible,0.2608021115324691,0.26,True
+T12 kuairec EASE robust,2.4389378325732696,2.44,True
+T12 kuairec EASE possible,3.9181783649075532,3.92,True
+T12 kuairec EASE B5,22.877840637725168,22.9,True
+T12 coat item-kNN reference,5.163418407369395,5.16,True
+T12 coat item-kNN possible,2.989263553136712,2.99,True
+T12 coat item-kNN B5,31.93877587806219,31.9,True
+T12 coat PureSVD reference,8.453960232489834,8.45,True
+T12 coat PureSVD possible,5.228161446421753,5.23,True
+T12 coat PureSVD B5,79.31981333003256,79.3,True
+T12 coat EASE reference,0.849679227610096,0.85,True
+T12 coat EASE possible,0.8273285992443322,0.83,True
+T12 coat EASE B5,23.393765434708566,23.4,True
+T12 yahoo-r3 item-kNN reference,3.5268797658999222,3.53,True
+T12 yahoo-r3 item-kNN possible,2.063613960437177,2.06,True
+T12 yahoo-r3 item-kNN B5,25.334987214171218,25.3,True
+T12 yahoo-r3 PureSVD reference,5.319124336051104,5.32,True
+T12 yahoo-r3 PureSVD possible,3.9721488969976284,3.97,True
+T12 yahoo-r3 PureSVD B5,69.44129939448969,69.4,True
+T12 yahoo-r3 EASE reference,1.3610769180701932,1.36,True
+T12 yahoo-r3 EASE possible,0.8155164319505258,0.82,True
+T12 yahoo-r3 EASE B5,18.520150908431724,18.5,True
+T14 ml-1m hidden n,160027.0,160027.0,True
+T14 ml-1m hidden bias,0.02871438825386216,0.03,True
+T14 ml-1m hidden MAE,0.7798839837986974,0.78,True
+T14 ml-1m hidden cov d=0.5,0.3912402282114893,0.39,True
+T14 ml-1m hidden cov d=1,0.6959888018896812,0.7,True
+T14 ml-1m hidden cov d=1.5,0.8787954532672612,0.88,True
+T14 ml-1m hidden cov d=2,0.9562011410574466,0.96,True
+T14 kuairec hidden n,31755.0,31755.0,True
+T14 kuairec hidden bias,0.008073706863826658,0.01,True
+T14 kuairec hidden MAE,0.8094276420265463,0.81,True
+T14 kuairec hidden cov d=0.5,0.333616753267202,0.33,True
+T14 kuairec hidden cov d=1,0.7052747598803338,0.71,True
+T14 kuairec hidden cov d=1.5,0.8972760195244843,0.9,True
+T14 kuairec hidden cov d=2,0.9456463549047394,0.95,True
+T14 kuairec never consumed n,282200.0,282200.0,True
+T14 kuairec never consumed bias,1.079056449714985,1.08,True
+T14 kuairec never consumed MAE,1.4311808531382975,1.43,True
+T14 kuairec never consumed cov d=0.5,0.2175797306874557,0.22,True
+T14 kuairec never consumed cov d=1,0.4447873848334514,0.45,False
+T14 kuairec never consumed cov d=1.5,0.5943231750531538,0.59,True
+T14 kuairec never consumed cov d=2,0.6940857547838413,0.69,True
+T14 yahoo-r3 hidden n,25754.0,25754.0,True
+T14 yahoo-r3 hidden bias,0.014454579742607804,0.01,True
+T14 yahoo-r3 hidden MAE,0.9720973137666968,0.97,True
+T14 yahoo-r3 hidden cov d=0.5,0.3338898811835055,0.33,True
+T14 yahoo-r3 hidden cov d=1,0.5974994175662033,0.6,True
+T14 yahoo-r3 hidden cov d=1.5,0.7805389454065388,0.78,True
+T14 yahoo-r3 hidden cov d=2,0.8887939737516503,0.89,True
+T14 yahoo-r3 random n,54000.0,54000.0,True
+T14 yahoo-r3 random bias,1.1023451128720951,1.1,True
+T14 yahoo-r3 random MAE,1.3401360704100223,1.34,True
+T14 yahoo-r3 random cov d=0.5,0.201,0.2,True
+T14 yahoo-r3 random cov d=1,0.41988888888888887,0.42,True
+T14 yahoo-r3 random cov d=1.5,0.6107777777777778,0.61,True
+T14 yahoo-r3 random cov d=2,0.7714074074074074,0.77,True
+T14 coat hidden n,1450.0,1450.0,True
+T14 coat hidden bias,-0.03793557736696953,-0.04,True
+T14 coat hidden MAE,0.9738842533572122,0.97,True
+T14 coat hidden cov d=0.5,0.29379310344827586,0.29,True
+T14 coat hidden cov d=1,0.5737931034482758,0.57,True
+T14 coat hidden cov d=1.5,0.7910344827586206,0.79,True
+T14 coat hidden cov d=2,0.9131034482758621,0.91,True
+T14 coat random n,4640.0,4640.0,True
+T14 coat random bias,0.3729628411543787,0.37,True
+T14 coat random MAE,0.9530353887350119,0.95,True
+T14 coat random cov d=0.5,0.27543103448275863,0.28,True
+T14 coat random cov d=1,0.5704741379310345,0.57,True
+T14 coat random cov d=1.5,0.8064655172413793,0.81,True
+T14 coat random cov d=2,0.9314655172413793,0.93,True
+T14 amazon-vg hidden n,12150.0,12150.0,True
+T14 amazon-vg hidden bias,0.018112330886051204,0.02,True
+T14 amazon-vg hidden MAE,0.6746418658284244,0.68,False
+T14 amazon-vg hidden cov d=0.5,0.5233744855967079,0.52,True
+T14 amazon-vg hidden cov d=1,0.7661728395061729,0.77,True
+T14 amazon-vg hidden cov d=1.5,0.8790946502057613,0.88,True
+T14 amazon-vg hidden cov d=2,0.9386008230452675,0.94,True
+T15 ml-1m cf no (Exp) infeasible,5.132450331125828,5.1,True
+T15 ml-1m cf no (Exp) out %,3.37347294938918,3.4,True
+T15 ml-1m cf no (Exp) providers out,7.0,7.0,True
+T15 ml-1m cf batch infeasible,5.13,5.1,True
+"T15 ml-1m cf batch feasible alone, not in batch",0.0,0.0,True
+T15 ml-1m cf batch out %,0.29,0.3,True
+T15 ml-1m cf batch providers out,3.0,3.0,True
+T15 ml-1m cf batch dNDCG,-0.0002,-0.0002,True
+T15 ml-1m cf sequential infeasible,5.13,5.1,True
+T15 ml-1m cf sequential out %,0.0,0.0,True
+T15 ml-1m cf sequential providers out,1.0,1.0,True
+T15 ml-1m cf sequential dNDCG,-0.0015,-0.0015,True
+T15 ml-1m mf no (Exp) infeasible,2.4834437086092715,2.5,True
+T15 ml-1m mf no (Exp) out %,7.63327674023769,7.6,True
+T15 ml-1m mf no (Exp) providers out,9.0,9.0,True
+T15 ml-1m mf batch infeasible,2.48,2.5,True
+"T15 ml-1m mf batch feasible alone, not in batch",0.0,0.0,True
+T15 ml-1m mf batch out %,1.63,1.6,True
+T15 ml-1m mf batch providers out,6.0,6.0,True
+T15 ml-1m mf batch dNDCG,-0.0013,-0.0013,True
+T15 ml-1m mf sequential infeasible,2.48,2.5,True
+T15 ml-1m mf sequential out %,1.41,1.4,True
+T15 ml-1m mf sequential providers out,5.0,5.0,True
+T15 ml-1m mf sequential dNDCG,-0.0037,-0.0037,True
+T15 ml-1m ease no (Exp) infeasible,3.8245033112582782,3.8,True
+T15 ml-1m ease no (Exp) out %,10.659321742124291,10.7,True
+T15 ml-1m ease no (Exp) providers out,8.0,8.0,True
+T15 ml-1m ease batch infeasible,4.6,4.6,True
+"T15 ml-1m ease batch feasible alone, not in batch",0.78,0.8,True
+T15 ml-1m ease batch out %,1.7399999999999998,1.7,True
+T15 ml-1m ease batch providers out,7.0,7.0,True
+T15 ml-1m ease batch dNDCG,-0.0017,-0.0017,True
+T15 ml-1m ease sequential infeasible,3.82,3.8,True
+T15 ml-1m ease sequential out %,1.59,1.6,True
+T15 ml-1m ease sequential providers out,4.0,4.0,True
+T15 ml-1m ease sequential dNDCG,-0.0095,-0.0095,True
+T15 goodreads-comics cf no (Exp) infeasible,14.46,14.5,True
+T15 goodreads-comics cf no (Exp) out %,43.50011690437222,43.5,True
+T15 goodreads-comics cf no (Exp) providers out,1120.0,1120.0,True
+T15 goodreads-comics cf batch infeasible,82.07,82.1,True
+"T15 goodreads-comics cf batch feasible alone, not in batch",67.61,67.6,True
+T15 goodreads-comics cf batch out %,19.220000000000002,19.2,True
+T15 goodreads-comics cf batch providers out,507.0,507.0,True
+T15 goodreads-comics cf batch dNDCG,-0.006,-0.006,True
+T15 goodreads-comics cf sequential infeasible,14.46,14.5,True
+T15 goodreads-comics cf sequential out %,22.35,22.4,True
+T15 goodreads-comics cf sequential providers out,713.0,713.0,True
+T15 goodreads-comics cf sequential dNDCG,-0.025,-0.025,True
+T15 goodreads-comics mf no (Exp) infeasible,33.22,33.2,True
+T15 goodreads-comics mf no (Exp) out %,83.33433193529059,83.3,True
+T15 goodreads-comics mf no (Exp) providers out,1551.0,1551.0,True
+T15 goodreads-comics mf batch infeasible,99.99,100.0,True
+"T15 goodreads-comics mf batch feasible alone, not in batch",66.76,66.8,True
+T15 goodreads-comics mf sequential infeasible,33.22,33.2,True
+T15 goodreads-comics mf sequential out %,76.59,76.6,True
+T15 goodreads-comics mf sequential providers out,1537.0,1537.0,True
+T15 goodreads-comics mf sequential dNDCG,-0.0123,-0.0123,True
+T15 goodreads-comics ease no (Exp) infeasible,23.12,23.1,True
+T15 goodreads-comics ease no (Exp) out %,63.91389177939646,63.9,True
+T15 goodreads-comics ease no (Exp) providers out,1464.0,1464.0,True
+T15 goodreads-comics ease batch infeasible,95.78,95.8,True
+"T15 goodreads-comics ease batch feasible alone, not in batch",72.66,72.7,True
+T15 goodreads-comics ease batch out %,15.620000000000001,15.6,True
+T15 goodreads-comics ease batch providers out,272.0,272.0,True
+T15 goodreads-comics ease batch dNDCG,-0.0032,-0.0032,True
+T15 goodreads-comics ease sequential infeasible,23.12,23.1,True
+T15 goodreads-comics ease sequential out %,41.27,41.3,True
+T15 goodreads-comics ease sequential providers out,1325.0,1325.0,True
+T15 goodreads-comics ease sequential dNDCG,-0.0306,-0.0306,True
+T15 ml-1m cf relaxed lower,0.1,0.1,True
+T15 ml-1m cf relaxed upper,0.08,0.1,True
+T15 ml-1m mf relaxed lower,0.33,0.3,True
+T15 ml-1m mf relaxed upper,0.1,0.1,True
+T15 ml-1m ease relaxed lower,0.1,0.1,True
+T15 ml-1m ease relaxed upper,1.09,1.1,True
+T15 goodreads-comics cf relaxed lower,19.54,19.5,True
+T15 goodreads-comics cf relaxed upper,40.76,40.8,True
+T15 goodreads-comics mf relaxed lower,8.08,8.1,True
+T15 goodreads-comics mf relaxed upper,57.79,57.8,True
+T15 goodreads-comics ease relaxed lower,14.05,14.1,True
+T15 goodreads-comics ease relaxed upper,46.54,46.5,True
+"T16 ('ml-10m', 'item-kNN') ref infeasible",0.48,0.5,True
+"T16 ('ml-10m', 'item-kNN') NDCG ref",0.2705,0.2705,True
+"T16 ('ml-10m', 'item-kNN') possible coverage",51.86,51.9,True
+"T16 ('ml-10m', 'item-kNN') delta possible",0.0043,0.0043,True
+"T16 ('ml-10m', 'item-kNN') delta B1",0.0025,0.0025,True
+"T16 ('ml-10m', 'item-kNN') delta B5",-0.1033,-0.103,True
+"T16 ('ml-10m', 'PureSVD') ref infeasible",0.5,0.5,True
+"T16 ('ml-10m', 'PureSVD') NDCG ref",0.3453,0.3453,True
+"T16 ('ml-10m', 'PureSVD') possible coverage",31.409999999999997,31.4,True
+"T16 ('ml-10m', 'PureSVD') delta possible",0.0008,0.0008,True
+"T16 ('ml-10m', 'PureSVD') delta B1",0.013,0.013,True
+"T16 ('ml-10m', 'PureSVD') delta B5",-0.2651,-0.265,True
+"T16 ('ml-10m', 'EASE') ref infeasible",0.37,0.4,True
+"T16 ('ml-10m', 'EASE') NDCG ref",0.4448,0.4448,True
+"T16 ('ml-10m', 'EASE') possible coverage",72.61999999999999,72.6,True
+"T16 ('ml-10m', 'EASE') delta possible",0.0018,0.0018,True
+"T16 ('ml-10m', 'EASE') delta B1",0.0033,0.0033,True
+"T16 ('ml-10m', 'EASE') delta B5",-0.2305,-0.231,True
+"T16 ('goodreads-comics', 'item-kNN') ref infeasible",14.46,14.5,True
+"T16 ('goodreads-comics', 'item-kNN') NDCG ref",0.3537,0.3537,True
+"T16 ('goodreads-comics', 'item-kNN') possible coverage",22.409999999999997,22.4,True
+"T16 ('goodreads-comics', 'item-kNN') delta possible",0.0015,0.0015,True
+"T16 ('goodreads-comics', 'item-kNN') delta B1",0.0809,0.0809,True
+"T16 ('goodreads-comics', 'item-kNN') delta B5",-0.0827,-0.083,True
+"T16 ('goodreads-comics', 'PureSVD') ref infeasible",33.22,33.2,True
+"T16 ('goodreads-comics', 'PureSVD') NDCG ref",0.2738,0.2738,True
+"T16 ('goodreads-comics', 'PureSVD') possible coverage",1.6600000000000035,1.8,False
+"T16 ('goodreads-comics', 'PureSVD') delta possible",0.0001,0.0001,True
+"T16 ('goodreads-comics', 'PureSVD') delta B1",0.063,0.063,True
+"T16 ('goodreads-comics', 'PureSVD') delta B5",-0.1715,-0.172,True
+"T16 ('goodreads-comics', 'EASE') ref infeasible",23.12,23.1,True
+"T16 ('goodreads-comics', 'EASE') NDCG ref",0.495,0.495,True
+"T16 ('goodreads-comics', 'EASE') possible coverage",22.71,23.0,False
+"T16 ('goodreads-comics', 'EASE') delta possible",0.0006,0.0006,True
+"T16 ('goodreads-comics', 'EASE') delta B1",0.0032,0.0032,True
+"T16 ('goodreads-comics', 'EASE') delta B5",-0.0529,-0.053,True
+"T16 ('bookcrossing', 'item-kNN') ref infeasible",0.0,0.0,True
+"T16 ('bookcrossing', 'item-kNN') NDCG ref",0.0487,0.0487,True
+"T16 ('bookcrossing', 'item-kNN') possible coverage",83.06,83.1,True
+"T16 ('bookcrossing', 'item-kNN') delta possible",0.0009,0.0009,True
+"T16 ('bookcrossing', 'item-kNN') delta B1",-0.0036,-0.0036,True
+"T16 ('bookcrossing', 'item-kNN') delta B5",-0.0042,-0.004,True
+"T16 ('bookcrossing', 'PureSVD') ref infeasible",0.37,0.4,True
+"T16 ('bookcrossing', 'PureSVD') NDCG ref",0.0513,0.0513,True
+"T16 ('bookcrossing', 'PureSVD') possible coverage",63.12,63.1,True
+"T16 ('bookcrossing', 'PureSVD') delta possible",0.0012,0.0012,True
+"T16 ('bookcrossing', 'PureSVD') delta B1",-0.0016,-0.0016,True
+"T16 ('bookcrossing', 'PureSVD') delta B5",-0.0326,-0.033,True
+"T16 ('bookcrossing', 'EASE') ref infeasible",0.0,0.0,True
+"T16 ('bookcrossing', 'EASE') NDCG ref",0.0663,0.0663,True
+"T16 ('bookcrossing', 'EASE') possible coverage",80.3,80.3,True
+"T16 ('bookcrossing', 'EASE') delta possible",0.0009,0.0009,True
+"T16 ('bookcrossing', 'EASE') delta B1",0.0025,0.0025,True
+"T16 ('bookcrossing', 'EASE') delta B5",-0.039,-0.039,True
+"T16 ('amazon-vg', 'item-kNN') ref infeasible",5.67,5.7,True
+"T16 ('amazon-vg', 'item-kNN') NDCG ref",0.0736,0.0736,True
+"T16 ('amazon-vg', 'item-kNN') possible coverage",48.17,48.2,True
+"T16 ('amazon-vg', 'item-kNN') delta possible",0.0018,0.0018,True
+"T16 ('amazon-vg', 'item-kNN') delta B1",0.0015,0.0015,True
+"T16 ('amazon-vg', 'item-kNN') delta B5",-0.0112,-0.011,True
+"T16 ('amazon-vg', 'PureSVD') ref infeasible",8.65,8.7,True
+"T16 ('amazon-vg', 'PureSVD') NDCG ref",0.0637,0.0637,True
+"T16 ('amazon-vg', 'PureSVD') possible coverage",35.290000000000006,35.3,True
+"T16 ('amazon-vg', 'PureSVD') delta possible",0.0002,0.0002,True
+"T16 ('amazon-vg', 'PureSVD') delta B1",0.0005,0.0005,True
+"T16 ('amazon-vg', 'PureSVD') delta B5",-0.0384,-0.038,True
+"T16 ('amazon-vg', 'EASE') ref infeasible",6.88,6.9,True
+"T16 ('amazon-vg', 'EASE') NDCG ref",0.08,0.08,True
+"T16 ('amazon-vg', 'EASE') possible coverage",55.21,55.2,True
+"T16 ('amazon-vg', 'EASE') delta possible",0.0001,0.0001,True
+"T16 ('amazon-vg', 'EASE') delta B1",0.0005,0.0005,True
+"T16 ('amazon-vg', 'EASE') delta B5",-0.0328,-0.033,True
+A.4 Goodreads item-kNN NDCG all users with B1,0.3878,0.388,True
+A.4 Goodreads PureSVD NDCG all users with B1,0.3159,0.316,True
+A.4 Goodreads EASE NDCG all users with B1,0.5232,0.523,True
+9.3 point cf shift 0,0.5319859820036292,0.53,True
+9.3 point cf shift 1,0.6119213112288204,0.61,True
+9.3 point cf shift -1,0.9193447528934457,0.92,True
+"9.3 robust d=1 cf +1, reference users",0.28982403514226923,0.29,True
+"9.3 point cf 0, reference users",0.2916442178086821,0.29,True
+"9.3 robust d=1 mf +1, reference users",0.2584948749869738,0.26,True
+"9.3 point mf 0, reference users",0.24236025802585273,0.24,True
+"9.3 robust d=1 ease +1, reference users",0.18445770065373052,0.18,True
+"9.3 point ease 0, reference users",0.1425486211996485,0.14,True
+9.3 noise cf point,0.773833806610447,0.77,True
+9.3 noise cf robust delta=1,0.8364020214764557,0.84,True
+9.3 noise cf plausible lambda=1,1.8074178083717782,1.81,True
+9.3 R2 cf reference,8.102793213671186,8.1,True
+9.3 R2 cf point,3.7658859649982315,3.8,True
+9.3 R2 cf robust delta=1,3.2137873074430217,3.2,True
+9.3 R2 cf plausible lambda=0.1,3.184195425119132,3.2,True
+9.3 R2 mf reference,4.910330907996803,4.9,True
+9.3 R2 mf point,0.3933854276873742,0.39,True
+9.3 R2 mf robust delta=1,0.4816271680972527,0.48,True
+9.3 R2 mf plausible lambda=0.1,0.7103089197372631,0.71,True
+9.3 R2 ease reference,5.134204591747623,5.1,True
+9.3 R2 ease point,0.5352819788276546,0.54,True
+9.3 R2 ease robust delta=1,0.5882134918577179,0.59,True
+9.3 R2 ease plausible lambda=0.1,0.7359678060006506,0.74,True
+9.6 seeds cf robust d=1 mean,0.4016360432931692,0.4,True
+9.6 seeds cf robust d=1 sd,0.004216143904301452,0.004,True
+9.6 seeds mf robust d=1 mean,0.32636354918759725,0.33,True
+9.6 seeds mf robust d=1 sd,0.014222992296544137,0.01,True
+9.6 seeds ease robust d=1 mean,0.1876169253316454,0.19,True
+9.6 seeds ease robust d=1 sd,0.0031328511653077344,0.003,True

@@ -1,0 +1,13 @@
+# FA*IR with target proportion p = 0.3 (p = 0.5 is infeasible for ~99% of users on the long-tail group).
+# FA*IR: (Cat) lower bounds from the binomial test (cat_rule=fair) and a long-tail protected-group minimum;
+# B6 = FA*IR ranked group fairness (one binary group), B1 evaluated against the same group target.
+name: X2_fair
+base: {fair_p: 0.3, max_users: 10000, dataset: ml-1m}
+sweep: {operator: [cf, mf, ease], cat_rule: [fixed, fair], protected: [longtail]}
+extra:
+  - {method: b6_fairstar, operator: cf, protected: longtail}
+  - {method: b6_fairstar, operator: mf, protected: longtail}
+  - {method: b6_fairstar, operator: ease, protected: longtail}
+  - {method: b1_topn, operator: cf, protected: longtail}
+  - {method: b1_topn, operator: mf, protected: longtail}
+  - {method: b1_topn, operator: ease, protected: longtail}

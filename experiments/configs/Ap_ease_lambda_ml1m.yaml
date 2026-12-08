@@ -1,0 +1,21 @@
+# EASE penalty selection on a separate split (seed 7, not the seed-42 split used for results):
+# B1 top-N NDCG@10 on 1,000 stratified users for each lambda and Gram input; CF and MF for reference.
+name: Ap_ease_lambda_ml1m
+base:
+  max_users: 10000
+  dataset: ml-1m
+  N: 10
+  M: 50
+  K: 5
+  k_latent: 50
+  k_nn: 20
+  seed: 7
+  user_sample: stratified
+  method: b1_topn
+  operator: ease
+sweep:
+  ease_lambda: [50.0, 100.0, 200.0, 500.0, 1000.0, 2000.0, 5000.0]
+  ease_input: [binary, ratings]
+extra:
+  - {operator: cf}
+  - {operator: mf}

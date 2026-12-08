@@ -1,0 +1,3 @@
+name: P_pairwise_goodreads
+base: {cat_upper_frac: 0.8, max_users: 10000, dataset: goodreads-comics, user_sample: stratified, time_limit_s: 30, warm_start: false}
+sweep: {operator: [cf, mf, ease], opt_sort_rules: [false, true], opt_pairwise: [false, true]}
